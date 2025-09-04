@@ -1,0 +1,1 @@
+# Fabric Advisor (ready)\n\nSimple Next.js app with an API route. Deploy to Vercel or run locally.

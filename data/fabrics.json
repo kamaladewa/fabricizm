@@ -1,0 +1,279 @@
+[
+  {
+    "name": "Katun Combed 30s",
+    "category": "natural",
+    "texture": "halus",
+    "traits": {
+      "breathability": 3,
+      "warmth": 1,
+      "thickness": 1,
+      "elasticity": 1,
+      "durability": 2,
+      "luxury": 1
+    },
+    "use": [
+      "Kaos",
+      "Kemeja",
+      "Seragam"
+    ],
+    "care": "easy",
+    "flags": {
+      "waterproof": false,
+      "wrinkleResist": false
+    },
+    "priceRange": [
+      35000,
+      70000
+    ],
+    "note": "Adem, nyaman untuk iklim tropis, cocok daily wear."
+  },
+  {
+    "name": "Corduroy",
+    "category": "cotton pile",
+    "texture": "berbulu wales (garis)",
+    "traits": {
+      "breathability": 1,
+      "warmth": 3,
+      "thickness": 3,
+      "elasticity": 1,
+      "durability": 3,
+      "luxury": 2
+    },
+    "use": [
+      "Celana",
+      "Jaket Fashion",
+      "Blazer/ Jas"
+    ],
+    "care": "normal",
+    "flags": {
+      "waterproof": false,
+      "wrinkleResist": 1
+    },
+    "priceRange": [
+      100000,
+      240000
+    ],
+    "note": "Hangat, tekstur klasik untuk musim sejuk."
+  },
+  {
+    "name": "Microsuede (Synthetic Suede)",
+    "category": "synthetic",
+    "texture": "beludru sintetis",
+    "traits": {
+      "breathability": 1,
+      "warmth": 2,
+      "thickness": 2,
+      "elasticity": 1,
+      "durability": 2,
+      "luxury": 2
+    },
+    "use": [
+      "Jaket Fashion",
+      "Rok"
+    ],
+    "care": "normal",
+    "flags": {
+      "waterproof": false,
+      "wrinkleResist": 1
+    },
+    "priceRange": [
+      90000,
+      220000
+    ],
+    "note": "Alternatif suede, lebih mudah dirawat."
+  },
+  {
+    "name": "Satin (Poly/ Silk)",
+    "category": "weave",
+    "texture": "licin, berkilau",
+    "traits": {
+      "breathability": 1,
+      "warmth": 1,
+      "thickness": 1,
+      "elasticity": 1,
+      "durability": 2,
+      "luxury": 3
+    },
+    "use": [
+      "Gaun/ Dress",
+      "Blouse",
+      "Rok"
+    ],
+    "care": "delicate",
+    "flags": {
+      "waterproof": false,
+      "wrinkleResist": 1
+    },
+    "priceRange": [
+      60000,
+      400000
+    ],
+    "note": "Elegan untuk gaun/ formal."
+  },
+  {
+    "name": "Wool",
+    "category": "animal fiber",
+    "texture": "hangat, bisa gatal",
+    "traits": {
+      "breathability": 2,
+      "warmth": 3,
+      "thickness": 2,
+      "elasticity": 1,
+      "durability": 3,
+      "luxury": 3
+    },
+    "use": [
+      "Hoodie/ Sweater",
+      "Blazer/ Jas",
+      "Jaket Fashion"
+    ],
+    "care": "delicate",
+    "flags": {
+      "waterproof": false,
+      "wrinkleResist": 1
+    },
+    "priceRange": [
+      250000,
+      800000
+    ],
+    "note": "Insulasi sangat baik, cocok cuaca dingin."
+  },
+  {
+    "name": "Nylon Ripstop",
+    "category": "synthetic",
+    "texture": "tenun anti sobek",
+    "traits": {
+      "breathability": 1,
+      "warmth": 1,
+      "thickness": 1,
+      "elasticity": 1,
+      "durability": 3,
+      "luxury": 1
+    },
+    "use": [
+      "Jaket Outdoor"
+    ],
+    "care": "easy",
+    "flags": {
+      "waterproof": true,
+      "wrinkleResist": 1
+    },
+    "priceRange": [
+      90000,
+      220000
+    ],
+    "note": "Ringan, kuat, tahan air (coated)."
+  },
+  {
+    "name": "Linen",
+    "category": "natural",
+    "texture": "kasar-halus alami",
+    "traits": {
+      "breathability": 3,
+      "warmth": 1,
+      "thickness": 1,
+      "elasticity": 0,
+      "durability": 2,
+      "luxury": 2
+    },
+    "use": [
+      "Kemeja",
+      "Blouse",
+      "Gaun/ Dress",
+      "Blazer/ Jas"
+    ],
+    "care": "normal",
+    "flags": {
+      "waterproof": false,
+      "wrinkleResist": 0
+    },
+    "priceRange": [
+      120000,
+      280000
+    ],
+    "note": "Sangat adem untuk tropis; mudah kusut (karakter linen)."
+  },
+  {
+    "name": "Rayon/ Viscose",
+    "category": "regenerated",
+    "texture": "sangat lembut, jatuh",
+    "traits": {
+      "breathability": 3,
+      "warmth": 1,
+      "thickness": 1,
+      "elasticity": 1,
+      "durability": 1,
+      "luxury": 2
+    },
+    "use": [
+      "Blouse",
+      "Gaun/ Dress",
+      "Rok"
+    ],
+    "care": "delicate",
+    "flags": {
+      "waterproof": false,
+      "wrinkleResist": 0
+    },
+    "priceRange": [
+      45000,
+      110000
+    ],
+    "note": "Drape bagus, sejuk; perawatan lembut."
+  },
+  {
+    "name": "Polyester",
+    "category": "synthetic",
+    "texture": "halus",
+    "traits": {
+      "breathability": 1,
+      "warmth": 1,
+      "thickness": 1,
+      "elasticity": 1,
+      "durability": 3,
+      "luxury": 1
+    },
+    "use": [
+      "Olahraga/ Athleisure",
+      "Seragam",
+      "Hoodie/ Sweater"
+    ],
+    "care": "easy",
+    "flags": {
+      "waterproof": false,
+      "wrinkleResist": 1
+    },
+    "priceRange": [
+      30000,
+      90000
+    ],
+    "note": "Awet, cepat kering, tak mudah kusut; kurang adem."
+  },
+  {
+    "name": "Denim",
+    "category": "cotton twill",
+    "texture": "twill, kaku-awal",
+    "traits": {
+      "breathability": 1,
+      "warmth": 2,
+      "thickness": 3,
+      "elasticity": 1,
+      "durability": 3,
+      "luxury": 1
+    },
+    "use": [
+      "Celana",
+      "Jaket Fashion"
+    ],
+    "care": "normal",
+    "flags": {
+      "waterproof": false,
+      "wrinkleResist": 1
+    },
+    "priceRange": [
+      80000,
+      250000
+    ],
+    "note": "Tahan lama, cocok celana & jaket kasual."
+  }
+]
